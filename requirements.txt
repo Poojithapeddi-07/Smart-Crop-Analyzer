@@ -1,0 +1,8 @@
+streamlit>=1.30.0
+pandas>=2.2.3
+numpy>=2.2.0
+scikit-learn>=1.5.0
+pymongo>=4.16.0
+python-dotenv>=1.0.0
+Pillow>=10.0.0
+xgboost>=2.0.0
